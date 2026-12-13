@@ -1,0 +1,43 @@
+{
+  "id": "dexterity",
+  "icon": "playercodex:textures/gui/stat_dexterity.png",
+  "icon_item": "minecraft:feather",
+  "translation_key": "stat.playercodex.dexterity",
+  "description_key": "stat.playercodex.dexterity.desc",
+  "max_level": 50,
+  "sort_order": 3,
+  "bindings": [
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "per_point": 0.012,
+      "operation": "ADD_MULTIPLIED_BASE",
+      "optional": false
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "per_point": 0.005,
+      "operation": "ADD_MULTIPLIED_BASE",
+      "optional": false
+    }
+  ],
+  "milestones": [
+    {
+      "required_level": 10,
+      "perk_id": "cat_step_1",
+      "translation_key": "perk.playercodex.cat_step.1",
+      "value": 0.12
+    },
+    {
+      "required_level": 20,
+      "perk_id": "cat_step_2",
+      "translation_key": "perk.playercodex.cat_step.2",
+      "value": 0.22
+    },
+    {
+      "required_level": 30,
+      "perk_id": "cat_step_3",
+      "translation_key": "perk.playercodex.cat_step.3",
+      "value": 0.30
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+plugins {
+    id 'fabric-loom' version "${loom_version}"
+    id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+
+loom {
+    splitEnvironmentSourceSets()
+
+    mods {
+        "playercodex" {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.client
+        }
+    }
+
+    runs {
+        client {
+            client()
+            configName = 'Client'
+            runDir 'run/client'
+            programArgs '--username', 'VUO_', '--width', '1280', '--height', '720'
+        }
+        server {
+            server()
+            configName = 'Server'
+            runDir 'run/server'
+            programArgs '--nogui'
+        }
+    }
+}
+
+sourceSets {
+    main {
+        java {
+            srcDir '../core-src/main/java'
+            srcDir '../common-src/main/java'
+        }
+        resources {
+            srcDir '../common-resources'
+        }
+    }
+    client {
+        java {
+            srcDir '../client-src-1.21.1/java'
+        }
+    }
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') {
+        expand 'version': project.version
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.encoding = 'UTF-8'
+    it.options.release = 21
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+
+jar {
+    manifest {
+        attributes('Implementation-Version': project.version)
+    }
+}

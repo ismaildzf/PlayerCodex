@@ -1,0 +1,37 @@
+{
+  "id": "luck",
+  "icon": "playercodex:textures/gui/stat_luck.png",
+  "icon_item": "minecraft:emerald",
+  "translation_key": "stat.playercodex.luck",
+  "description_key": "stat.playercodex.luck.desc",
+  "max_level": 50,
+  "sort_order": 5,
+  "bindings": [
+    {
+      "attribute": "minecraft:generic.luck",
+      "per_point": 0.15,
+      "operation": "ADD_VALUE",
+      "optional": false
+    }
+  ],
+  "milestones": [
+    {
+      "required_level": 10,
+      "perk_id": "traveler_star_1",
+      "translation_key": "perk.playercodex.traveler_star.1",
+      "value": 0.04
+    },
+    {
+      "required_level": 20,
+      "perk_id": "traveler_star_2",
+      "translation_key": "perk.playercodex.traveler_star.2",
+      "value": 0.08
+    },
+    {
+      "required_level": 30,
+      "perk_id": "traveler_star_3",
+      "translation_key": "perk.playercodex.traveler_star.3",
+      "value": 0.12
+    }
+  ]
+}

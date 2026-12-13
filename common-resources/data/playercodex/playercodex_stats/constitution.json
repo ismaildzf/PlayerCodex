@@ -1,0 +1,43 @@
+{
+  "id": "constitution",
+  "icon": "playercodex:textures/gui/stat_constitution.png",
+  "icon_item": "minecraft:golden_apple",
+  "translation_key": "stat.playercodex.constitution",
+  "description_key": "stat.playercodex.constitution.desc",
+  "max_level": 50,
+  "sort_order": 1,
+  "bindings": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "per_point": 1.0,
+      "operation": "ADD_VALUE",
+      "optional": false
+    },
+    {
+      "attribute": "minecraft:generic.knockback_resistance",
+      "per_point": 0.01,
+      "operation": "ADD_VALUE",
+      "optional": false
+    }
+  ],
+  "milestones": [
+    {
+      "required_level": 10,
+      "perk_id": "deep_breath_1",
+      "translation_key": "perk.playercodex.deep_breath.1",
+      "value": 0.35
+    },
+    {
+      "required_level": 20,
+      "perk_id": "deep_breath_2",
+      "translation_key": "perk.playercodex.deep_breath.2",
+      "value": 0.65
+    },
+    {
+      "required_level": 30,
+      "perk_id": "deep_breath_3",
+      "translation_key": "perk.playercodex.deep_breath.3",
+      "value": 1.00
+    }
+  ]
+}

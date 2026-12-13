@@ -1,0 +1,110 @@
+name: Bug report
+description: Report a crash, a broken feature, or a compatibility problem.
+title: "[Bug]: "
+labels: ["bug", "needs-info"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please fill every field; a report without a log and exact versions usually cannot be reproduced.
+
+  - type: input
+    id: mod-version
+    attributes:
+      label: Mod version
+      description: The full version, e.g. 1.4.2+1.21.1
+      placeholder: 1.4.2+1.21.1
+    validations:
+      required: true
+
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: Minecraft version
+      placeholder: 1.21.1
+    validations:
+      required: true
+
+  - type: input
+    id: loader
+    attributes:
+      label: Loader and loader version
+      placeholder: NeoForge 21.1.80
+    validations:
+      required: true
+
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: Other mods
+      description: List them, or write "only this mod". A full mod list is best.
+      placeholder: Example Library 2.3.0, JEI 19.0.0.1
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Place a conductor block
+        2. Set a route with two stops
+        3. Break the block while the train is moving
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: input
+    id: log
+    attributes:
+      label: Log link
+      description: Upload `logs/latest.log` to https://mclo.gs and paste the link. Do not paste the whole log here.
+      placeholder: https://mclo.gs/...
+    validations:
+      required: true
+
+  - type: textarea
+    id: crash-report
+    attributes:
+      label: Crash report
+      description: If the game crashed, attach or link the newest file from `crash-reports/`.
+      placeholder: https://mclo.gs/... or drag the file here
+    validations:
+      required: false
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Where does it happen?
+      options:
+        - Singleplayer
+        - Dedicated server
+        - Both
+        - Client connecting to a server
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I tested with only this mod and its required dependencies.
+          required: true
+        - label: I searched existing issues for the same problem.
+          required: true
+        - label: I am using the latest version for my Minecraft line.
+          required: true

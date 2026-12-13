@@ -1,0 +1,30 @@
+# Gradle & Build outputs
+.gradle/
+**/build/
+**/out/
+**/.idea/
+**/*.iml
+**/*.ipr
+**/*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# Minecraft runtime directories
+**/run/
+**/logs/
+**/crash-reports/
+**/screenshots/
+
+# Packaged release jars (published via GitHub Releases, not tracked in git)
+release/
+
+# OS & Temp files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.log
+__pycache__/
+*.pyc

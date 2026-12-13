@@ -1,0 +1,67 @@
+plugins {
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+
+sourceSets {
+    main {
+        java {
+            srcDir '../core-src/main/java'
+            srcDir '../common-src/main/java'
+            srcDir '../client-src-1.21.1/java'
+        }
+        resources {
+            srcDir '../common-resources'
+        }
+    }
+}
+
+neoForge {
+    version = project.neoforge_version
+
+    runs {
+        server {
+            server()
+            gameDirectory = project.file('run/server')
+            programArgument '--nogui'
+        }
+        client {
+            client()
+            gameDirectory = project.file('run/client')
+            programArgument '--username'
+            programArgument 'VUO_'
+            programArgument '--width'
+            programArgument '1280'
+            programArgument '--height'
+            programArgument '720'
+        }
+    }
+
+    mods {
+        playercodex {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+jar {
+    manifest {
+        attributes('Implementation-Version': project.version)
+    }
+}

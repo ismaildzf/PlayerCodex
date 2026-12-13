@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "playercodex",
+  "version": "${version}",
+  "name": "PlayerCodex",
+  "description": "PlayerEX-inspired RPG player stats with subtle progression, exact-point exponential Vanilla XP costs, data-driven cross-mod bindings, and a clean Codex UI.",
+  "authors": ["V_eno"],
+  "license": "MIT",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.veno.playercodex.fabric.PlayerCodexFabric"],
+    "client": ["com.veno.playercodex.fabric.client.PlayerCodexFabricClient"]
+  },
+  "mixins": [
+    "playercodex.mixins.json",
+    {
+      "config": "playercodex.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

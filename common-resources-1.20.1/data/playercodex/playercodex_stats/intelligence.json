@@ -1,0 +1,49 @@
+{
+  "id": "intelligence",
+  "icon": "playercodex:textures/gui/stat_intelligence.png",
+  "icon_item": "minecraft:enchanted_book",
+  "translation_key": "stat.playercodex.intelligence",
+  "description_key": "stat.playercodex.intelligence.desc",
+  "max_level": 50,
+  "sort_order": 4,
+  "bindings": [
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "per_point": 0.015,
+      "operation": "ADD_MULTIPLIED_BASE",
+      "optional": true
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "per_point": 5.0,
+      "operation": "ADD_VALUE",
+      "optional": true
+    },
+    {
+      "attribute": "spell_power:all",
+      "per_point": 0.015,
+      "operation": "ADD_MULTIPLIED_BASE",
+      "optional": true
+    }
+  ],
+  "milestones": [
+    {
+      "required_level": 10,
+      "perk_id": "world_insight_1",
+      "translation_key": "perk.playercodex.world_insight.1",
+      "value": 0.10
+    },
+    {
+      "required_level": 20,
+      "perk_id": "world_insight_2",
+      "translation_key": "perk.playercodex.world_insight.2",
+      "value": 0.18
+    },
+    {
+      "required_level": 30,
+      "perk_id": "world_insight_3",
+      "translation_key": "perk.playercodex.world_insight.3",
+      "value": 0.25
+    }
+  ]
+}

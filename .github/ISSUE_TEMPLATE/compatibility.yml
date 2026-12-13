@@ -1,0 +1,59 @@
+name: Compatibility report
+description: Report whether this mod works with another mod, modpack, or server setup.
+title: "[Compat]: "
+labels: ["compat", "needs-info"]
+body:
+  - type: input
+    id: mod-version
+    attributes:
+      label: Mod version
+      placeholder: 1.4.2+1.21.1
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Minecraft / loader versions
+      placeholder: 1.21.1 / NeoForge 21.1.80
+    validations:
+      required: true
+
+  - type: input
+    id: other-project
+    attributes:
+      label: Other mod or modpack
+      placeholder: Example Physics 1.4.0
+    validations:
+      required: true
+
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - Works
+        - Works with a workaround
+        - Crash on startup
+        - Crash in game
+        - Visual bug
+        - Performance problem
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details and steps
+      description: What happens, and how can a maintainer reproduce it?
+    validations:
+      required: true
+
+  - type: input
+    id: log
+    attributes:
+      label: Log link
+      description: Upload `logs/latest.log` to https://mclo.gs and paste the link.
+      placeholder: https://mclo.gs/...
+    validations:
+      required: true
