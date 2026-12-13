@@ -23,7 +23,7 @@ jobs:
         with:
           distribution: temurin
           java-version: "21"
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v5
       - name: Run JUnit 5 suite
         working-directory: core-tests
         run: chmod +x gradlew && ./gradlew test --no-daemon
@@ -57,7 +57,7 @@ jobs:
         with:
           distribution: temurin
           java-version: ${{ matrix.java }}
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v5
       - name: Build JAR
         working-directory: ${{ matrix.dir }}
         run: chmod +x gradlew && ./gradlew build --no-daemon
