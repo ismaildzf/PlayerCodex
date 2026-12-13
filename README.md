@@ -65,6 +65,12 @@ Override or extend stat bindings and max levels via `data/playercodex/playercode
 * **NeoForge 1.21.1:** `cd neoforge-1.21.1 && ./gradlew build`
 * **Forge 1.20.1:** `cd forge-1.20.1 && ./gradlew build`
 
+## Links
+
+- **Source & Releases:** [GitHub](https://github.com/ismaildzf/PlayerCodex)
+- **Bug Reports:** [GitHub Issues](https://github.com/ismaildzf/PlayerCodex/issues)
+- **Modrinth:** [Modrinth](https://modrinth.com/mod/playercodex)
+
 ## License
 
 Licensed under the [MIT License](LICENSE).

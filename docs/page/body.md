@@ -81,7 +81,9 @@ Yes—free to include in CurseForge or Modrinth modpacks with credit and a link 
 ## Credits & License
 
 - Author & Code: **V_eno**
-- License: **MIT**
+- License: **MIT** ([LICENSE](https://github.com/ismaildzf/PlayerCodex/blob/main/LICENSE))
+- Source Code: [GitHub](https://github.com/ismaildzf/PlayerCodex)
+- Bug Reports & Suggestions: [GitHub Issues](https://github.com/ismaildzf/PlayerCodex/issues)
 
 ---
 
