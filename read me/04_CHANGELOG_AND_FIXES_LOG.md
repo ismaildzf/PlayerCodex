@@ -1,5 +1,13 @@
 # PlayerCodex — Changelog & Verification Log
 
+## 1.0.0 (2026-12-13) — STABLE RELEASE (PUBLISHED)
+- Promoted PlayerCodex from `1.0.0-beta.1` to official stable **`1.0.0`** Release across Fabric `1.21.1`, NeoForge `1.21.1`, and Forge `1.20.1`.
+- Upgraded Modrinth page description images from `_350.webp` thumbnails to full high-resolution `raw_url` assets.
+- Packaged and verified (`preflight.py` `0` errors):
+  - `playercodex-fabric-1.0.0+1.21.1-fabric.jar` (`134,899` B) — SHA-256: `0abf8a198728c60cfd6ab20344b838a1692aa72036c6669af840c78a2643f570`
+  - `playercodex-neoforge-1.0.0+1.21.1-neoforge.jar` (`133,029` B) — SHA-256: `882d8d50f9837cfb7dbdef3e27d84fcfc3963daec81a09785e47f45062f1a9f2`
+  - `playercodex-forge-1.0.0+1.20.1-forge.jar` (`145,004` B) — SHA-256: `6a87179650546b5fa468431eb8c80ab413454032ca5bd42d44e3e4394b663b9f`
+
 ## 1.0.0-beta.1 (2026-12-10) — PUBLIC BETA RELEASE PACKAGE (VERIFIED)
 - **Full Identity Rebrand (`VitalEX` -> `PlayerCodex` / `modId = playercodex`):**
   - Migrated all packages (`com.veno.playercodex.*`), assets (`assets/playercodex/`), datapacks (`data/playercodex/playercodex_stats/`), Mixins (`playercodex.mixins.json`, `playercodex.client.mixins.json`), command root (`/playercodex`), and config (`config/playercodex.json`) with `0` leftover `vitalex` references in code/resources/JARs.

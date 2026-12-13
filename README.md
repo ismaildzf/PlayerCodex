@@ -20,13 +20,13 @@ A lightweight, **Vanilla-authentic** RPG player attributes and progression mod f
 
 ---
 
-## Supported Platforms (`1.0.0-beta.1`)
+## Supported Platforms (`1.0.0`)
 
 | Loader | Minecraft | Java | Artifact |
 | :--- | :---: | :---: | :--- |
-| **Fabric** | `1.21.1` | Java 21 | `playercodex-fabric-1.0.0-beta.1+1.21.1-fabric.jar` |
-| **NeoForge** | `1.21.1` | Java 21 | `playercodex-neoforge-1.0.0-beta.1+1.21.1-neoforge.jar` |
-| **Forge** | `1.20.1` | Java 17 | `playercodex-forge-1.0.0-beta.1+1.20.1-forge.jar` |
+| **Fabric** | `1.21.1` | Java 21 | `playercodex-fabric-1.0.0+1.21.1-fabric.jar` |
+| **NeoForge** | `1.21.1` | Java 21 | `playercodex-neoforge-1.0.0+1.21.1-neoforge.jar` |
+| **Forge** | `1.20.1` | Java 17 | `playercodex-forge-1.0.0+1.20.1-forge.jar` |
 
 *(Fabric requires **Fabric API**.)*
 

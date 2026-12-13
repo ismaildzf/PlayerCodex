@@ -4,7 +4,7 @@
 
 | Version | Minecraft | Loaders | Supported |
 | :--- | :---: | :--- | :---: |
-| `1.0.0-beta.1` | `1.21.1` / `1.20.1` | Fabric, NeoForge, Forge | Yes |
+| `1.0.0` | `1.21.1` / `1.20.1` | Fabric, NeoForge, Forge | Yes |
 
 ## Reporting a Vulnerability
 

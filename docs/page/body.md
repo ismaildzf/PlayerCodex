@@ -2,8 +2,6 @@
 
 **Vanilla-authentic RPG player stats, exact-point Vanilla XP leveling, and milestone perks for Fabric 1.21.1, NeoForge 1.21.1, and Forge 1.20.1.** *(Fabric requires Fabric API; NeoForge and Forge require zero external dependencies.)*
 
-> **Public Beta Notice:** `1.0.0-beta.1` is feature-complete and tested across singleplayer and dedicated servers. Please share any feedback before the `1.0.0` stable release.
-
 ![PlayerCodex RPG Attributes screen showing five core stats, dynamic title, XP progress bar, and upgrade buttons](assets/01-hero.png)
 
 Vanilla Minecraft gives you no permanent character growth beyond armor and tools. **PlayerCodex** adds a clean, PlayerEX-inspired RPG progression system accessed directly from a Book tab on your Inventory screen—spending exact Vanilla XP points while leaving plenty of XP for enchanting and anvil repairs, with zero HUD clutter and full server configurability.
@@ -47,7 +45,7 @@ Vanilla Minecraft gives you no permanent character growth beyond armor and tools
 ## Installation
 
 1. Install **Fabric** (`1.21.1`), **NeoForge** (`1.21.1`), or **Forge** (`1.20.1`).
-2. Drop the matching `playercodex-*-1.0.0-beta.1+*.jar` into your `mods/` folder.
+2. Drop the matching `playercodex-*-1.0.0+*.jar` into your `mods/` folder.
 3. **Fabric only:** install **Fabric API** (required). NeoForge and Forge need no dependencies.
 4. Launch once to generate `config/playercodex.json`, edit if desired, and restart.
 5. **Multiplayer:** install the same jar on both the server and all clients.
@@ -58,9 +56,9 @@ Vanilla Minecraft gives you no permanent character growth beyond armor and tools
 
 | Minecraft | Loader | Channel | Required Dependencies |
 |---|---|---|---|
-| `1.21.1` | Fabric (`0.16+`) | Beta (`1.0.0-beta.1`) | Fabric API |
-| `1.21.1` | NeoForge (`21.1+`) | Beta (`1.0.0-beta.1`) | None |
-| `1.20.1` | Forge (`47.4+`) | Beta (`1.0.0-beta.1`) | None |
+| `1.21.1` | Fabric (`0.16+`) | Release (`1.0.0`) | Fabric API |
+| `1.21.1` | NeoForge (`21.1+`) | Release (`1.0.0`) | None |
+| `1.20.1` | Forge (`47.4+`) | Release (`1.0.0`) | None |
 
 Optional cross-mod Intelligence bindings activate automatically when **Iron's Spellbooks** or **Spell Power** are installed.
 

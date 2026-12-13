@@ -4,7 +4,19 @@ All notable changes to **PlayerCodex** are documented in this file.
 
 ## [Unreleased]
 
-- Prepare `1.0.0` stable release after Public Beta feedback.
+- Future post-1.0.0 enhancements and new Minecraft version ports.
+
+## [1.0.0] - 2026-12-13
+
+### Changed
+- Promoted **PlayerCodex** to stable **1.0.0** Release across **Fabric 1.21.1**, **NeoForge 1.21.1**, and **Forge 1.20.1** (enabling full CurseForge App and modpack ecosystem indexing).
+- Verified live singleplayer client UI, exact Vanilla XP math synchronization, Constitution extra hearts HUD, and Tome of Renewal crafting recipe.
+
+### Compatibility
+- **Fabric 1.21.1** (requires **Fabric API**).
+- **NeoForge 1.21.1** (no external dependencies).
+- **Forge 1.20.1** (no external dependencies).
+- Required on **both client and server**.
 
 ## [1.0.0-beta.1] - 2026-12-10
 
